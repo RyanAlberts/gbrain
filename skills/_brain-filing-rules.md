@@ -22,6 +22,7 @@ not the source, not the skill that's running.
 | Research about a company -> `sources/` | -> `companies/` | Primary subject is a company |
 | Reusable framework/thesis -> `sources/` | -> `concepts/` | It's a mental model |
 | Tweet thread about policy -> `media/` | -> `civic/` or `concepts/` | media/ is for content ops |
+| Chart/data analysis -> `sources/` or `concepts/` | -> `analyses/` | One chart + commentary + decision implications (added 2026-08-24, newsletter-ingest a16z-charts) |
 
 ## What `sources/` Is Actually For
 
@@ -39,6 +40,7 @@ Not everything deserves a brain page. Before creating a new entity page:
 - **People:** Will you interact with them again? Are they relevant to your work?
 - **Companies:** Are they relevant to your work or interests?
 - **Concepts:** Is this a reusable mental model worth referencing later?
+- **Analyses:** Will this chart or data insight inform an investing, operating, or product decision later?
 - **When in doubt, DON'T create.** A missing page can be created later.
   A junk page wastes attention and degrades search quality.
 
